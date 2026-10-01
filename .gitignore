@@ -1,0 +1,16 @@
+# Large raw data file (exceeds GitHub 100MB limit)
+data/flights.csv
+
+# Python byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environment
+env/
+venv/
+ENV/
+
+# Streamlit local runtime state
+.streamlit/secrets.toml
